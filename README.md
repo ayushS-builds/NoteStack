@@ -1,4 +1,4 @@
-# IntelliNotes 🧠
+# Notestack🧠
 
 **AI-powered study assistant** that turns any PDF into structured learning material.
 
